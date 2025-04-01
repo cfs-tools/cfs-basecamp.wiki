@@ -1,4 +1,4 @@
-## Challenge 4/1/25
+## Challenge
 Install and run cFS Basecamp's [Payload Manager Project](https://spacesteps.com/2024/10/12/cfs-payload-manager-app/). In the project's operations section, you are instructed to set a detector fault. The detector data is corrupted with a string in the first column of the detector data. To win the challenge send the detector's corrupted data string to <open.stemware@gmail.com> with the subject line _cFS Basecamp Challenge 4/1/25_.
 
 To do the challenge you'll need a Linux environment with an internet connection. No coding required! 
