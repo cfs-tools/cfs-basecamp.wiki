@@ -14,5 +14,25 @@ These courses are under development and will be matured and customized based on 
 
 ![cFS Mission Apps](https://github.com/cfs-tools/cfs-basecamp/blob/develop/docs/images/cFS-Mission-Apps.png)
 
-
-
+## Systems Engineering topics include
+1. Decomposing mission functional and hardware interface requirements into a cFS architecture 
+2. Creating a synchronous system using the Scheduler app
+3. Identifying and using essential ops use cases for analysis, design and testing  
+4. App reuse, repurpose, and creation analysis
+5. Data Management
+   * Onboard file management
+   * File transfer between flight and ground
+   * Managing stored and real-time data
+   * Managing packet flow rates with "filter tables"
+6. Payload Management App/Interface Design 
+   * Hands on projects available 
+7. Autonomous Operations
+   * How to use the Stored Command and Limit Checker apps for ops
+   * Ideas for creating a mission-specific Systems Manager app
+8. Fault Detection Isolation and Recovery (FDIR)
+   * How to use the Stored Command and Limit Checker apps for FDIR
+9. Creating a closed-loop attitude control software system with the [42 Simulator](https://github.com/ericstoneking/42)
+10. Health & Safety
+    * How to use the Checksum and Health & Safety apps
+11. Sustaining Engineering (on orbit maintenance)
+    * How to use the Memory Manager and Memory Dwell apps
