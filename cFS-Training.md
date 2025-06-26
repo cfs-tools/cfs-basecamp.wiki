@@ -1,4 +1,4 @@
-The Open STEMware Foundation offers cFS training. Its goal is to provide free training to educational institutions and reasonably priced training to commercial companies. Virtual and on-site training is available. Please send an email to open.stemware@gmail.com to discuss your specific training needs. [Donations](https://www.paypal.com/ncp/payment/DDUBUHGU69YZ2) [Donations](https://www.paypal.com/US/fundraiser/charity/4791620) are also appreciated to support the creation and distribution of free educational material. The following courses are available:
+The Open STEMware Foundation offers cFS training. Its goal is to provide free training to educational institutions and reasonably priced training to commercial companies. Virtual and on-site training is available. Please send an email to open.stemware@gmail.com to discuss your specific training needs. [Donations](https://www.paypal.com/ncp/payment/DDUBUHGU69YZ2) are also appreciated to support the creation and distribution of free educational material. The following courses are available:
 
 ## cFS Overview
 * Introduce flight software concepts
