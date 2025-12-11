@@ -1,9 +1,11 @@
-Installing Basecamp assumes a working knowledge of using computers and Linux. If needed the [Space Steps](https://spacesteps.com/) website provides introductory educational material for space careers that may help get you started.
+Basecamp is designed to help users learn and adopt the core Flight System (cFS).  Initially learning about flight software using Basecamp may be challenging because Basecamp makes some assumptions about what users know. The [Space Steps](https://spacesteps.com/) website provides introductory educational material for space careers that may help get you started.
 
-Once Basecamp is installed, the following sequence will help you get started
+Once Basecamp is installed, the following sequence can start your flight software journey:
 
-1. Open the cFS Overview slide deck using the main menu: **Help->Tech Docs...** _basecamp-cfs-overview.pdf_
-2. Use the main menu to launch **Tutorials->Basecamp Introduction->**
-   * Basecamp Feature Overview
-   * Basecamp Demo App
+1. The cFS Overview slide deck introduces flight software concepts and the cFS.
+   * Open the slide deck using the main menu: **Help->Tech Docs...** and open _basecamp-cfs-overview.pdf_
+2. Basecamp's introductory tutorial describes how to use Basecamp's GUI to interact with a cFS target's apps. 
+   * Launch the tutorial using the main menu **Tutorials->Basecamp Introduction->** and open the following lessons: 
+     * Basecamp Feature Overview
+     * Basecamp Demo App
 
