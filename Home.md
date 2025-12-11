@@ -10,11 +10,11 @@ Welcome to the cFS Basecamp educational wiki! Basecamp comes with everything you
 
 ## Live streaming Classes
 
-Coming in 2026 live streaming classes!
+Coming soon in 2026!
 
 ## Feedback
 
 Please send an email to open.stemware@gmail.com with questions, comments, etc. Feedback is always appreciated.
 * If you're a recent graduate, what challenges are you experiencing?
 * How could Basecamp better serve your learning needs?
-* Are you interested in training for your organization? 
+* Are you interested in instructor led training for your organization? 
