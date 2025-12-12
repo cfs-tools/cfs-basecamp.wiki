@@ -4,6 +4,7 @@ Once Basecamp is installed, the following sequence can start your flight softwar
 
 1. The cFS Overview slide deck introduces flight software concepts and the cFS.
    * Open the slide deck using the main menu: **Help->Tech Docs...** and open _basecamp-cfs-overview.pdf_
+
 2. Basecamp's introductory tutorial describes how to use Basecamp's GUI to interact with a cFS target's apps. 
    * Launch the tutorial using the main menu **Tutorials->Basecamp Introduction->** and open the following lessons: 
      * Basecamp Feature Overview
