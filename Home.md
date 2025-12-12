@@ -14,7 +14,7 @@ Coming soon in 2026!
 
 ## Feedback
 
-Please send an email to open.stemware@gmail.com with questions, comments, etc. Feedback is always appreciated.
+Please send emails to open.stemware@gmail.com with questions, comments, etc. Feedback is always appreciated.
 * If you're a recent graduate, what challenges are you experiencing?
 * How could Basecamp better serve your learning needs?
 * Are you interested in instructor led training for your organization? 
