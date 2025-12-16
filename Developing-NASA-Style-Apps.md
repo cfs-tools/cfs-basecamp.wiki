@@ -15,7 +15,7 @@
 * The _NASA Proxy App_ tool downloads NASA apps from their github repos and integrates them with the Basecamp cFS target.
 * When this tool is launched from the main menu **File->Download NASA App...** a list of available NASA apps in presented to the user.    
 
-![Create NASA style app link error](https://github.com/cfs-tools/cfs-basecamp/blob/develop/docs/images/wiki-nasa-app-github.png)
+![Add NASA style app link error](https://github.com/cfs-tools/cfs-basecamp/blob/develop/docs/images/wiki-nasa-app-github.png)
 
 ### 3. Basecamp’s built-in tutorials describe in detail how to work with the tools mentioned above. The main menu **Tutorials** include:
 * _Build and Run the cFS_
