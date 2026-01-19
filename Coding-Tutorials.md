@@ -1,1 +1,2 @@
-# Coming Soon . . .
+### After either a [NASA-style app](https://github.com/cfs-tools/cfs-basecamp/wiki/Developing-NASA-Style-Apps) or a [Basecamp-style app](https://github.com/cfs-tools/cfs-basecamp/wiki/Developing-Basecamp-Style-Apps) is created, a coding tutorial is added to the main screen's Tutorial dropdown menu. This screen shows the Basecamp _**Hello World**_ coding tutorial being started.
+![Basecamp code tutorial slide link error](https://github.com/cfs-tools/cfs-basecamp/blob/develop/docs/images/wiki-code-tutorial.png)
